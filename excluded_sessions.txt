@@ -1,0 +1,5 @@
+# Sessions that must NOT enter the analysis. One per line: <session_id> <reason>.
+# Every excluded session must be mentioned in the paper (Methods or Limitations). Never delete CSV files instead.
+# Example:
+# 20261125_193012_AC_PERF_COLD charger was unplugged by accident during run 14
+20261128_014750_TEST smoke test (setup check, no pinning), not part of the study

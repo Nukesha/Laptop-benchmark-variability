@@ -1,0 +1,16 @@
+benchmark,arm,sessions,reported_value_mean_s,between_session_cv_pct,between_ci_lo,between_ci_hi,mean_within_session_cv_pct,p_value
+compute,"A: naive, mean of all runs",3,0.9276,0.6318,,,1.5806,
+compute,"B: naive + statistics only (drop first 3, median)",3,0.9226,0.4867,,,1.5064,
+compute,C: proposed protocol (median after warm-up),3,0.9277,0.8861,,,2.7859,
+compute,"permutation test on within-session CV, A vs C",6,,,,,,0.1
+compute,"permutation test on within-session CV, B vs C",6,,,,,,0.1
+chase,"A: naive, mean of all runs",3,1.125,0.736,,,1.9231,
+chase,"B: naive + statistics only (drop first 3, median)",3,1.1212,1.0676,,,1.8422,
+chase,C: proposed protocol (median after warm-up),3,1.1267,0.9684,,,2.3656,
+chase,"permutation test on within-session CV, A vs C",6,,,,,,0.2
+chase,"permutation test on within-session CV, B vs C",6,,,,,,0.2
+bw,"A: naive, mean of all runs",3,0.556,2.677,,,3.5516,
+bw,"B: naive + statistics only (drop first 3, median)",3,0.5487,3.0133,,,3.3558,
+bw,C: proposed protocol (median after warm-up),3,0.5474,2.9135,,,3.7104,
+bw,"permutation test on within-session CV, A vs C",6,,,,,,0.8
+bw,"permutation test on within-session CV, B vs C",6,,,,,,0.5

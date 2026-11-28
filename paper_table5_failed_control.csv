@@ -1,0 +1,4 @@
+benchmark,ref_cond,ref_median_s,ctrl_median_s,ref_ghz,ctrl_ghz,ref_cv,ctrl_cv,mannwhitney_p
+compute,AC_PERF_COLD,0.9305,0.9291,4.2519,4.2303,1.2074,1.225,0.3555
+chase,AC_PERF_COLD,1.1185,1.1248,4.2912,4.3119,4.1871,1.8744,0.7731
+bw,AC_PERF_COLD,0.5866,0.5475,4.2859,4.2909,4.8654,4.5163,0.0017

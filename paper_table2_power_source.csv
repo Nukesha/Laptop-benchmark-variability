@@ -1,0 +1,4 @@
+benchmark,ac_median_s,bat_median_s,slowdown_x,spread_of_condition_medians_pct,median_within_session_cv_ac,median_within_session_cv_bat,mannwhitney_p
+compute,0.9234,2.4302,2.6317,224.5968,0.9365,3.9387,0.0
+chase,1.1167,2.0866,1.8685,92.6728,1.6668,3.7105,0.0
+bw,0.5688,1.0893,1.915,136.3482,4.5593,7.6698,0.0

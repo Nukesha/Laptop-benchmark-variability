@@ -1,0 +1,40 @@
+{
+  "session": "20261128_014750_TEST",
+  "args": {
+    "cond": "TEST",
+    "protocol": "phase1",
+    "power": "ac",
+    "mode": "bal",
+    "thermal": "na",
+    "turbo": "on",
+    "runs": 3,
+    "warmup": 0,
+    "bench": "compute,chase,bw",
+    "pin": -1,
+    "high": false,
+    "pause": 0.0,
+    "cooldown": 0,
+    "heat_soak": 0,
+    "scale": 1.0,
+    "chase_kb": 65536,
+    "bw_kb": 262144,
+    "bench_bin": null,
+    "note": "",
+    "force": false
+  },
+  "bench_binary": "C:\\lvk\\bench.exe",
+  "system": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "python": "3.12.10",
+    "logical_cpus": 12,
+    "powercfg_activescheme": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+  },
+  "bench_version": "bench version=1.0 compiled=Nov 28 2026_01:45:53",
+  "started": "2026-11-28T01:47:50.861",
+  "battery_pct_at_start": 86,
+  "finished": "2026-11-28T01:47:59.946",
+  "duration_s": 9.1,
+  "failures": 0
+}

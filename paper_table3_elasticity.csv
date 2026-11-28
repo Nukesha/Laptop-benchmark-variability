@@ -1,0 +1,10 @@
+benchmark,scope,elasticity,r2,p,n
+compute,"pooled, all 12 sessions",-1.0004,0.9937,0.0,360
+compute,AC sessions only,-0.1604,0.1969,0.0,180
+compute,battery sessions only,-1.0043,0.9776,0.0,180
+chase,"pooled, all 12 sessions",-0.5736,0.9561,0.0,360
+chase,AC sessions only,-0.1554,0.0229,0.0424,180
+chase,battery sessions only,-0.4586,0.792,0.0,180
+bw,"pooled, all 12 sessions",-0.6573,0.9639,0.0,360
+bw,AC sessions only,-0.4759,0.0345,0.0125,180
+bw,battery sessions only,-0.6907,0.8964,0.0,180

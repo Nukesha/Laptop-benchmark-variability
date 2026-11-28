@@ -1,0 +1,40 @@
+{
+  "session": "20261128_041446_BAT_EFF_COLD",
+  "args": {
+    "cond": "BAT_EFF_COLD",
+    "protocol": "phase1",
+    "power": "bat",
+    "mode": "eff",
+    "thermal": "cold",
+    "turbo": "on",
+    "runs": 30,
+    "warmup": 0,
+    "bench": "compute,chase,bw",
+    "pin": 2,
+    "high": false,
+    "pause": 0.0,
+    "cooldown": 480,
+    "heat_soak": 0,
+    "scale": 1.0,
+    "chase_kb": 65536,
+    "bw_kb": 262144,
+    "bench_bin": null,
+    "note": "",
+    "force": false
+  },
+  "bench_binary": "C:\\lvk\\bench.exe",
+  "system": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "python": "3.12.10",
+    "logical_cpus": 12,
+    "powercfg_activescheme": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+  },
+  "bench_version": "bench version=1.0 compiled=Nov 28 2026_01:45:53",
+  "started": "2026-11-28T04:14:47.067",
+  "battery_pct_at_start": 90,
+  "finished": "2026-11-28T04:26:09.803",
+  "duration_s": 202.9,
+  "failures": 0
+}
