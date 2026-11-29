@@ -2,6 +2,7 @@
 
 Code and data for the study *"Architectural Sources of Performance Variability on Consumer Laptops: Effects of Frequency
 Scaling, Thermal Limits, and the Memory Hierarchy"* (Student Research Challenge, Architecture of Computers).
+Done by : Ashik Patteri (student number 76614) and Nuraiym Nurzhanova (student number 77244)
 
 The kit measures how much the run time of three fixed-work micro-benchmarks varies from run to run under different
 power sources, Windows power modes and thermal states, and tests whether a measurement protocol reduces that variability.
