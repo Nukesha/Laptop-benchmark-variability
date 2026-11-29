@@ -83,4 +83,4 @@ Columns added by `analyze.py` when HWiNFO logs are present: `hw_temp_mean`, `hw_
 
 ## Reproduce
 1. `build.bat` (needs 64-bit MinGW-w64 gcc), 2. run the run_*.bat scripts (see COMMANDS.md),
-3. `py -m pip install pandas numpy matplotlib scipy`, 4. `py analyze.py phase1`, `py analyze.py phase2` and `py paper_analysis.py` (all numbers, tables and figures in the paper come from `paper_analysis.py`; Phase 2 is run with `run_phase2.bat`)
+3. `py -m pip install pandas numpy matplotlib scipy`, 4. `py analyze.py phase1`, `py analyze.py phase2` and `py paper_analysis.py` (all numbers, tables and figures in the paper come from paper_analysis.py and session_comparison.py`; Phase 2 is run with `run_phase2.bat`)
