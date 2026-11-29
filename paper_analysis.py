@@ -6,12 +6,15 @@ import matplotlib.pyplot as plt, matplotlib.ticker
 from scipy import stats
 rng = np.random.default_rng(2026)
 os.makedirs("results", exist_ok=True)
+# Data may sit in data/ (local layout) or in the repository root (GitHub layout).
+CSV_GLOB = "data/*.csv" if glob.glob("data/*.csv") else "2026*.csv"
+EXCL = "data/excluded_sessions.txt" if os.path.exists("data/excluded_sessions.txt") else "excluded_sessions.txt"
 exc = set()
-if os.path.exists("data/excluded_sessions.txt"):
-    for l in open("data/excluded_sessions.txt", encoding="utf-8"):
+if os.path.exists(EXCL):
+    for l in open(EXCL, encoding="utf-8"):
         l = l.strip()
         if l and not l.startswith("#"): exc.add(l.split()[0])
-d = pd.concat([pd.read_csv(f) for f in sorted(glob.glob("data/*.csv"))])
+d = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(CSV_GLOB))])
 d = d[(d.warmup == 0) & (~d.session.isin(exc))].copy()
 d["f"] = (d.f0_ghz + d.f1_ghz) / 2
 main = d[(d.turbo == "on") & (d.protocol == "phase1")].copy()

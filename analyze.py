@@ -29,7 +29,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 HERE = Path(__file__).resolve().parent
-DATA = HERE / "data"
+DATA = HERE / "data" if (HERE / "data").exists() else HERE  # GitHub layout: data in repo root
 HW = HERE / "hwinfo"
 OUT = HERE / "results"
 
@@ -157,7 +157,7 @@ def merge_hwinfo(df):
 
 # ------------------------------------------------------------------ loading
 def load_runs():
-    files = sorted(DATA.glob("*.csv")) if DATA.exists() else []
+    files = sorted(DATA.glob("20*_*.csv")) if DATA.exists() else []
     files = [f for f in files if f.name != "excluded_sessions.csv"]
     if not files:
         sys.exit("No data/*.csv found. Run runner.py first.")
